@@ -11,7 +11,7 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 <p align="center">
     <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=js,html,css,py,java,cs,swift,ts,react,vite,nodejs,postgres,git,unity,apple,raspberrypi&perline=8" />
+        <img src="https://skillicons.dev/icons?i=js,html,css,py,java,cs,nodejs,git,raspberrypi&perline=8" />
     </a>
 </p>
 
@@ -21,10 +21,8 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 ### What I’m Working On
 
-* **Engineering Horizons:** Currently serving as the Software Team Lead for our Raspberry Pi-based rover project. We’re focusing on autonomous navigation and hardware integration.
-* **Retro Portfolio:** Building a personal portfolio site with a **Retro Windows OS aesthetic** using **React** and **Vite**.
-* **Automation:** Writing Python-based automation tools to streamline data extraction from professional platforms like Handshake.
-* **Google Tools:** Writing internal google add-ons to the process of making accessible resources is easy and convinent.
+* **Engineering Horizons:** Currently serving as the Software Team Lead for 2 Projects: a Rasberry Pi driven Rover and a 4DOF Robotic arm
+* **Learning MCP and AI Training:** Through the creation of a self guided "curious" AI name BORB
 
 ---
 
@@ -32,13 +30,11 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 * **Teaching Assistant:** Facilitating computer science courses at UW, where I lead sections and help students master fundamental programming concepts.
 * **Engineering Horizons Officer:** Managing software workflows and coordinating between hardware and firmware teams to ensure project milestones are met.
-* **Global Perspectives:** Currently preparing for study abroad programs to broaden my perspective on international tech ecosystems.
 
 ---
 
 ### 📫 Connect with Me
 
-<!-- * **Portfolio:** [Link to your retro portfolio] -->
 * **LinkedIn:** https://www.linkedin.com/in/blake-robinson002400/
 * **Email:** b.robinson.cse@gmail.com 
 
