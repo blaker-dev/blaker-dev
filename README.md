@@ -11,7 +11,7 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 <p align="center">
     <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=js,html,css,py,java,cs,nodejs,git,raspberrypi&perline=8" />
+        <img src="https://skillicons.dev/icons?i=js,html,css,py,java,cs,nodejs,git,raspberrypi&perline=9" />
     </a>
 </p>
 
