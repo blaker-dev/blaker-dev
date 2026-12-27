@@ -23,6 +23,7 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 * **Engineering Horizons:** Currently serving as the Software Team Lead for 2 Projects: a Rasberry Pi driven Rover and a 4DOF Robotic arm
 * **Learning MCP and AI Training:** Through the creation of a self guided "curious" AI name BORB
+* **Linux Dotfiles:** trying to figure out the ideal setup for my current fedora 44 daily driver
 
 ---
 
