@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 
 ![Header](./github-header-banner.png)
@@ -17,7 +17,7 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 </div>
 
----
+--- -->
 
 ### What I’m Working On
 
