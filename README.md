@@ -1,11 +1,12 @@
-<!-- <div align="center">
+<div align="center">
 
-
-![Header](./github-header-banner.png)
-
-<br>
-
-I am a **Computer Science** student at the **University of Washington** with a focus on building functional, high-performance, and visually engaging software. Whether I’m leading software teams for robotics or helping students debug complex logic as a **Teaching Assistant**, I’m driven by the intersection of systems engineering and creative design.
+<!-- ![Header](./github-header-banner.png) -->
+<pre>
+⣤⣤⣤⣤⡀⠀⢠⣤⠀⠀⠀⠀⠀⢀⣤⣤⣄⠀⠀⣤⡄⠀⣠⣤⠀⢠⣤⣤⣤⣤⡄⠀⣤⣤⣤⣤⡀⠀⠀⠀⠀⠀⠀⠀⣤⣤⣤⣄⠀⠀⢠⣤⣤⣤⣤⡄⠀⣤⡄⠀⠀⣤⡄
+⣿⣇⣀⣿⡇⠀⢸⣿⠀⠀⠀⠀⠀⣿⡏⠈⣿⡇⠀⣿⣷⡾⠟⠁⠀⢸⣿⣀⣀⡀⠀⠀⣿⡇⠀⣹⣿⠀⠀⠀⠀⠀⠀⠀⣿⡇⠈⢻⣷⠀⢸⣿⣀⣀⡀⠀⠀⢹⣿⡀⣸⣿⠁
+⣿⡏⠉⢻⣷⠀⢸⣿⠀⠀⠀⠀⠀⣿⡟⠛⣿⡇⠀⣿⡟⣿⣆⠀⠀⢸⣿⠉⠉⠁⠀⠀⣿⡟⢿⣿⠁⠀⠰⠶⠶⠶⠆⠀⣿⡇⠀⣸⣿⠀⢸⣿⠉⠉⠁⠀⠀⠀⢻⣷⣿⠃⠀
+⠿⠷⠶⠿⠋⠀⠸⠿⠶⠶⠶⠆⠀⠿⠇⠀⠿⠇⠀⠿⠇⠈⠻⠷⠀⠸⠿⠶⠶⠶⠆⠀⠿⠇⠈⠻⠷⠀⠀⠀⠀⠀⠀⠀⠿⠷⠾⠟⠁⠀⠸⠿⠶⠶⠶⠆⠀⠀⠈⠿⠏⠀⠀
+</pre>
 
 <br>
 
@@ -17,7 +18,7 @@ I am a **Computer Science** student at the **University of Washington** with a f
 
 </div>
 
---- -->
+---
 
 ### What I’m Working On
 
